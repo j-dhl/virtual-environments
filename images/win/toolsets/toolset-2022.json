@@ -150,12 +150,11 @@
         "addon_list": [],
         "additional_tools": [
             "cmake;3.18.1",
-            "cmake;3.22.1",
             "patcher;v4"
         ],
         "ndk": {
             "versions": [
-                "23", "24", "25"
+                "21", "23", "24"
             ]
         }
     },
